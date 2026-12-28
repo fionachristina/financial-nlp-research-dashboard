@@ -1,6 +1,6 @@
-# Financial NLP research dashboard
+# A Comparative Evaluation of Open-Weight Large Language Models: A Finance NLP Case Study
 
-Interactive portfolio and reproducible evaluation dashboard for Fiona Ochieng's MSc Data Science research. The study compared original Qwen2.5-1.5B-Instruct with task-specific 4-bit QLoRA adapters on two held-out financial NLP benchmarks.
+Interactive thesis research dashboard for Fiona Ochieng's MSc Data Science research. The study compared original Qwen2.5-1.5B-Instruct with task-specific 4-bit QLoRA adapters on two held-out financial NLP benchmarks.
 
 ## Key findings
 
@@ -11,7 +11,7 @@ Interactive portfolio and reproducible evaluation dashboard for Fiona Ochieng's 
 
 ## View locally
 
-Open `index.html` in a browser. The static HTML/CSS/JavaScript needs no backend, GPU, API key, or external dependencies. It includes a portfolio summary with a plain-language introduction and conclusion, a guide to terminology and illustrative examples, experiment details, filters, confusion matrices, compute comparisons, and aggregate CSV downloads for further analysis. The illustrative examples are fictional and are not recorded model outputs or evaluated data. This presentation-only revision leaves the saved experiment metrics and data unchanged.
+Open `index.html` in a browser. The static HTML/CSS/JavaScript needs no backend, GPU, API key, or external dependencies. It includes the research background, aim and objectives, two experiment summaries, results overview, detailed evaluation charts, filters, confusion matrices, error analyses, computational cost, methodology, and aggregate CSV downloads. This presentation-only revision leaves the saved experiment metrics and data unchanged.
 
 ## Reproduce the aggregate inputs
 
@@ -21,7 +21,7 @@ The source of truth is the archived Kaggle notebook outputs. Run:
 python3 build_data.py /path/to/Fiona_Ochieng_Financial_NLP_Kaggle_Code_and_Results.zip
 ```
 
-The Python script validates paired records, counts, metrics, and confusion matrices before generating the aggregate data and CSVs. The archive itself, raw data, individual prediction text, test IDs, model weights, optimizer state, and thesis draft are **not included**. Original notebook links may require repository-owner permission. No live market prediction, ticker matching, or production social-media validation is claimed. Paired bootstrap intervals quantify uncertainty conditional on this frozen model pair and test sample, not variation across training seeds.
+The Python script validates paired records, counts, metrics, and confusion matrices before generating the aggregate data and CSVs. The archive itself, raw data, individual prediction text, test IDs, model weights, optimizer state, and thesis draft are **not included**. Original notebook links may require repository-owner permission. The results apply to the specified datasets and experimental conditions. Paired bootstrap intervals quantify uncertainty conditional on this frozen model pair and test sample, not variation across training seeds.
 
 ### Source benchmarks
 
