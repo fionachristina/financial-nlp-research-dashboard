@@ -11,7 +11,7 @@ Interactive thesis research dashboard for Fiona Ochieng's MSc Data Science resea
 
 ## View locally
 
-Open `index.html` in a browser. The static HTML/CSS/JavaScript needs no backend, GPU, API key, or external dependencies. It includes the research background, aim and objectives, two experiment summaries, results overview, detailed evaluation charts, filters, confusion matrices, error analyses, computational cost, methodology, a conclusion, and aggregate CSV downloads. This presentation-only revision leaves the saved experiment metrics and data unchanged.
+Open `index.html` in a browser. The static HTML/CSS/JavaScript needs no backend, GPU, API key, or external dependencies. It includes the research background, aim and objectives, two experiment summaries, results overview, detailed evaluation charts, filters, confusion matrices, dataset-quality checks, source-derived dataset samples, detailed qualitative error audits, computational cost, methodology, a conclusion, and aggregate CSV downloads. This presentation-only revision leaves the saved experiment metrics and data unchanged.
 
 ## Reproduce the aggregate inputs
 
@@ -21,7 +21,7 @@ The source of truth is the archived Kaggle notebook outputs. Run:
 python3 build_data.py /path/to/Fiona_Ochieng_Financial_NLP_Kaggle_Code_and_Results.zip
 ```
 
-The Python script validates paired records, counts, metrics, and confusion matrices before generating the aggregate data and CSVs. The archive itself, raw data, individual prediction text, test IDs, model weights, optimizer state, and thesis draft are **not included**. Original notebook links may require repository-owner permission. The results apply to the specified datasets and experimental conditions. Paired bootstrap intervals quantify uncertainty conditional on this frozen model pair and test sample, not variation across training seeds.
+The Python script validates paired records, counts, metrics, and confusion matrices before generating the aggregate data and CSVs. The archive itself, raw data, verbatim individual prediction text, test IDs, model weights, optimizer state, and thesis draft are **not included**. Original notebook links may require repository-owner permission. The results apply to the specified datasets and experimental conditions. Paired bootstrap intervals quantify uncertainty conditional on this frozen model pair and test sample, not variation across training seeds.
 
 ### Source benchmarks
 

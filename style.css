@@ -15,3 +15,6 @@
 /* Align header and body cells consistently across all data tables. */
 .data-table .col-text{text-align:left}
 .data-table .col-value{text-align:center;font-variant-numeric:tabular-nums}
+
+/* Allow descriptive sample and audit columns to wrap on narrow screens. */
+.data-table .col-text{white-space:normal;overflow-wrap:anywhere}
