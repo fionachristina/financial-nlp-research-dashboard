@@ -11,7 +11,7 @@ Interactive portfolio and reproducible evaluation dashboard for Fiona Ochieng's 
 
 ## View locally
 
-Open `index.html` in a browser. The static HTML/CSS/JavaScript needs no backend, GPU, API key, or external dependencies. It includes a portfolio summary, experiment details, filters, confusion matrices, compute comparisons, and aggregate CSV downloads for further analysis.
+Open `index.html` in a browser. The static HTML/CSS/JavaScript needs no backend, GPU, API key, or external dependencies. It includes a portfolio summary with a plain-language introduction and conclusion, a guide to terminology and illustrative examples, experiment details, filters, confusion matrices, compute comparisons, and aggregate CSV downloads for further analysis. The illustrative examples are fictional and are not recorded model outputs or evaluated data. This presentation-only revision leaves the saved experiment metrics and data unchanged.
 
 ## Reproduce the aggregate inputs
 
