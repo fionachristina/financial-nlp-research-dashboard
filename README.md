@@ -5,13 +5,13 @@ Interactive thesis research dashboard for Fiona Ochieng's MSc Data Science resea
 ## Key findings
 
 - Financial PhraseBank (unanimous-label subset): 339 matched held-out statements, macro-F1 69.80% → 97.99% (+28.19 percentage points, paired 95% confidence interval +23.76 to +32.86 pp).
-- Neutral statements incorrectly classified positive: 118/208 → 1/208. Positive precision 40.98% → 98.80%.
+- Neutral statements incorrectly classified positive: 118/208 → 1/208. Positive precision 40.98% → 98.80%. Macro precision 77.49% → 98.81%; macro recall 78.04% → 97.21%.
 - FinQA: 1,147 matched held-out questions, execution accuracy 1.31% → 66.87%; much of the gain coincided with improved output format adherence.
 - Development-only sensitivity study: nine configurations, on 512 training and 100 development examples. These results did not change the final test protocol.
 
 ## View locally
 
-Open `index.html` in a browser. The static HTML/CSS/JavaScript needs no backend, GPU, API key, or external dependencies. It includes the research background, aim and objectives, two experiment summaries, results overview, detailed evaluation charts, filters, confusion matrices, error analyses, computational cost, methodology, and aggregate CSV downloads. This presentation-only revision leaves the saved experiment metrics and data unchanged.
+Open `index.html` in a browser. The static HTML/CSS/JavaScript needs no backend, GPU, API key, or external dependencies. It includes the research background, aim and objectives, two experiment summaries, results overview, detailed evaluation charts, filters, confusion matrices, error analyses, computational cost, methodology, a conclusion, and aggregate CSV downloads. This presentation-only revision leaves the saved experiment metrics and data unchanged.
 
 ## Reproduce the aggregate inputs
 
