@@ -1,0 +1,3 @@
+task,training_seconds,peak_allocated_gib,peak_reserved_gib,optimizer_steps,train_examples,gpu,baseline_seconds_per_item,fine_tuned_seconds_per_item,unit
+FinQA,9621.971861962,8.802162170410156,10.2265625,782,6251,Tesla T4,1.4489827810915465,1.3042147984925985,question
+PhraseBank,934.0731706009999,2.5192084312438965,3.70703125,198,1581,Tesla T4,0.054379745330380265,0.07234373235397876,sentence
